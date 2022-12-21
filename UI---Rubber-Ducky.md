@@ -11,7 +11,7 @@
 ![Rubber Ducky p2](https://github.com/GeekTech-mirror/qt-cybersecurity_lesson/blob/dev/documentation/Cybersecurity_Lesson/Rubber_Ducky/rubber_ducky-p2.png)
 <p style="text-align: center;"><strong><i>Rubber Ducky UI Page 2</iz></strong></p>
 
-- The arrows, along the button, switches between button pages.
+- The arrows, along the bottom, switches between button pages.
 - The macro buttons, on page 2, insert sets of commands that only appear once in the script that the students will be creating.
 
 
