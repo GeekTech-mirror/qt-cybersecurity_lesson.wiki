@@ -1,5 +1,3 @@
-Main Window UI
-=============
 ![Main Window UI](https://github.com/GeekTech-mirror/qt-cybersecurity_lesson/blob/dev/documentation/Cybersecurity_Lesson/Main_Window/main_window-ui.png)
 <p style="text-align: center;"><strong><i>Main Winodow UI</iz></strong></p>
 
